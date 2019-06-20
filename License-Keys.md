@@ -3,7 +3,7 @@ License keys are essential to a **licensing solution.** Having license keys auto
 Many other licensing solutions provide the customer with a file to activate their product, not SecureApp. Although giving a file may bring a more secure feeling, SecureApp provides a short cryptographically generated license key. It's encrypted with **military-grade strength** and encoded with **ZBase32** to prevent confusion of similar characters.
 
 ## Algorithm
-The algorithm for generating license keys can is [here](https://github.com/developervariety/secureapp/blob/master/SecureApp/SecureApp.Utilities/LicenseKey/Generator.cs).
+The algorithm for generating license keys is [this class](https://github.com/developervariety/secureapp/blob/master/SecureApp/SecureApp.Utilities/LicenseKey/Generator.cs).
 ```
 NM1O9-7E3B6-B8X6UW-CMHS5-H8UTO
 This license key is valid.
