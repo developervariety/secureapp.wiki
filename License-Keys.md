@@ -1,10 +1,9 @@
-## Description
-License keys is an essential to a **licensing solution.** Having license keys automates the process of sales without having to manage a **hardware fingerprint approved** list. 
+License keys are essential to a **licensing solution.** Having license keys automates the process of sales without having to manage a **hardware fingerprint approved** list. 
 
-Many other licensing solutions provide the customer with a file to activate their product, not SecureApp. Although providing a file may bring a more secure feeling, SecureApp provides a short cryptogpraphically generated license key. It's encrypted with **military-grade strength** and encoded with **ZBase32** to prevent confusion of similar characters.
+Many other licensing solutions provide the customer with a file to activate their product, not SecureApp. Although giving a file may bring a more secure feeling, SecureApp provides a short cryptographically generated license key. It's encrypted with **military-grade strength** and encoded with **ZBase32** to prevent confusion of similar characters.
 
 ## Algorithm
-The algorithm for generating license keys can be found [here](https://github.com/developervariety/secureapp/blob/master/SecureApp/SecureApp.Utilities/LicenseKey/Generator.cs).
+The algorithm for generating license keys can is [here](https://github.com/developervariety/secureapp/blob/master/SecureApp/SecureApp.Utilities/LicenseKey/Generator.cs).
 ```
 NM1O9-7E3B6-B8X6UW-CMHS5-H8UTO
 This license key is valid.
@@ -22,3 +21,5 @@ Expiration date: 7/16/2019 3:41 AM
 
 ### Possible improvements
 * Port the algorithm to a native language
+* Randomize the algorithm for production-use
+* Obfuscate library (.NET or native language)
