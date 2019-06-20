@@ -1,10 +1,18 @@
-License keys are essentials to a **licensing** system. This automates the process of sales without having to manage a "hardware ID approved" list all the time. 
+## Description
+License keys is an essential to a **licensing solution.** Having license keys automates the process of sales without having to manage a **hardware fingerprint approved** list. 
 
-Although a license key could be generated for any application due to the fact it's open-sourced. **The license key STILL has to be verified and go thru a licensing server even if the client has figured your generation sequence.** Multiple failed attempts will blacklist the potential "blackhat" client for a predetermined period of time.
+Many other licensing solutions provide the customer with a file to activate their product, not SecureApp. Although providing a file may bring a more secure feeling, SecureApp provides a short cryptogpraphically generated license key. It's encrypted with **military-grade strength** and encoded with **ZBase32** to prevent confusion of similar characters.
 
-You could add more layers to prevent anyone from generating a license key, perhaps even moving the generator and verification to C++ and call it from there to prevent de-compiling from the .NET aspect.
+## Algorithm
+The algorithm for generating license keys can be found [here](https://github.com/developervariety/secureapp/blob/master/SecureApp/SecureApp.Utilities/LicenseKey/Generator.cs).
+```
+NM1O9-7E3B6-B8X6UW-CMHS5-H8UTO
+This license key is valid.
 
-License keys are short for those who may have their clients type out the license key manually. Encoded with **ZBase32** to prevent confusion between characters like zero (0) and o (O) etc. There are different tiers an administrator can grant along with different editions unlocking special features on their software.
+AppId: 926cd2aa03cd4a44851aead91e43162c
+Tier: Bronze
+Expiration date: 7/16/2019 3:41 AM
+```
 
 ### Tiers
 * Bronze
@@ -12,7 +20,5 @@ License keys are short for those who may have their clients type out the license
 * Gold
 * Platinum
 
-### Editions
-* Standard
-* Professional
-* Enterprise
+### Possible improvements
+* Port the algorithm to a native language
