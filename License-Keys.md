@@ -13,9 +13,9 @@ Tier: Bronze
 Expiration date: 7/16/2019 3:41 AM
 ```
 
-Although a license key could be validated on the client side, it does not mean it will work for the application. Once validated, it **must** go through the server to be validated once again and receive authorization.
+Although a license key could be validated on the client side, it does not mean it will work for the application. Once approved, it **must** go through the server to be validated once again and receive authorization. When a license key is activated from being validated on the client side and server side, it will be saved to the directory of the program for future verification purposes.
 
-Genuine license keys must be generated with a secret key (generated when application is created on panel), and validated and stored on the server otherwise it's a useless non-functioning string.
+Genuine license keys must be generated with a secret key (made when the application is created on panel), and validated and stored on the server otherwise it's a useless non-functioning string.
 
 ### Tiers
 * Bronze
@@ -24,6 +24,6 @@ Genuine license keys must be generated with a secret key (generated when applica
 * Platinum
 
 ### Possible improvements
-* Port the algorithm to a native language
+* Port the algorithm to a native language to avoid easy decompilation
 * Randomize the algorithm for production-use
-* Obfuscate library (.NET or native language)
+* Obfuscate library (.NET/native language)
