@@ -15,6 +15,8 @@ Expiration date: 7/16/2019 3:41 AM
 
 Although a license key could be validated on the client side, it does not mean it will work for the application. Once validated, it **must** go through the server to be validated once again and receive authorization.
 
+Genuine license keys must be generated with a secret key, and validated and stored on the server otherwise it's a useless non-functioning string.
+
 ### Tiers
 * Bronze
 * Silver
